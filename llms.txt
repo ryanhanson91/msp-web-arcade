@@ -11,7 +11,7 @@ The arcade lives at https://webgames.minimalstylepublishing.com. High scores and
 - Prism Breaker
 - Star Swarm
 - Void Drifter
-- Maze Chomp
+- Corridor Dash
 - Block Stacker
 - Paddle Duel
 - Garden Crawler
