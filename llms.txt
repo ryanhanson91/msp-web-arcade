@@ -1,0 +1,25 @@
+# Minimal Style Publishing Arcade
+
+> Ten original browser games published by Minimal Style Publishing.
+
+The arcade lives at https://webgames.minimalstylepublishing.com. High scores and medals stay in the browser.
+
+## Games
+
+- Neon Serpent
+- River Hopper
+- Prism Breaker
+- Star Swarm
+- Void Drifter
+- Maze Chomp
+- Block Stacker
+- Paddle Duel
+- Garden Crawler
+- Sky Climber
+
+## Minimal Style Publishing
+
+- Minimal Style Publishing: https://minimalstylepublishing.com
+- Clappy Cat: https://clappycat.com
+- Tally for Cal'ies: https://tallyforcalies.com
+- Tally for Cal'ies on the App Store: https://apps.apple.com/app/id6788913612
